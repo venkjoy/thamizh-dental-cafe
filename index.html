@@ -4,32 +4,91 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#45472A" />
-    <title>Dr. Thamizh's Dental & Cosmetic Cafe | Dentist in Anna Nagar, Chennai</title>
-    <meta name="description" content="Discover thoughtful dental and cosmetic care at Dr. Thamizh's Dental & Cosmetic Cafe in Anna Nagar, Chennai. Enquire about your smile consultation." />
+
+    <!-- Performance: preconnect to font origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Performance: preload LCP hero image -->
+    <link rel="preload" as="image" href="/images/clinic/reception.webp" fetchpriority="high" />
+
+    <title>Dr. Thamizh's Dental &amp; Cosmetic Cafe | Dentist in Anna Nagar, Chennai</title>
+    <meta
+      name="description"
+      content="Experience thoughtful, luxury dental and cosmetic care at Dr. Thamizh's Dental &amp; Cosmetic Cafe in Anna Nagar, Chennai. Led by a former Dean with 30+ years of expertise. Enquire about your smile consultation today."
+    />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <link rel="canonical" href="https://www.example.com/" />
+    <link rel="canonical" href="https://www.thamizhsdental.com/" />
+    <!-- TODO: Update domain above once confirmed by client -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Dr. Thamizh's Dental & Cosmetic Cafe" />
-    <meta property="og:description" content="Your favourite spot for a smile makeover. Dental and cosmetic care in Anna Nagar, Chennai." />
-    <meta property="og:image" content="/images/clinic/reception.webp" />
-    <meta property="og:locale" content="en_IN" />
-    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:url"         content="https://www.thamizhsdental.com/" />
+    <meta property="og:title"       content="Dr. Thamizh's Dental &amp; Cosmetic Cafe | Anna Nagar, Chennai" />
+    <meta property="og:description" content="Your favourite spot for a smile makeover. Expert dental and cosmetic care in Anna Nagar, Chennai — led by a former Dean with 30+ years of expertise." />
+    <meta property="og:image"       content="https://www.thamizhsdental.com/images/clinic/reception.webp" />
+    <meta property="og:locale"      content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content="Dr. Thamizh's Dental &amp; Cosmetic Cafe | Anna Nagar, Chennai" />
+    <meta name="twitter:description" content="Your favourite spot for a smile makeover. Expert dental and cosmetic care in Anna Nagar, Chennai." />
+    <meta name="twitter:image"       content="https://www.thamizhsdental.com/images/clinic/reception.webp" />
+
+    <!-- Local Business + Dentist Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Dentist",
       "name": "Dr. Thamizh's Dental & Cosmetic Cafe",
+      "url": "https://www.thamizhsdental.com/",
       "telephone": "+917550055403",
+      "image": "https://www.thamizhsdental.com/images/clinic/reception.webp",
+      "description": "A luxury dental and cosmetic clinic in Anna Nagar, Chennai, led by Dr. Thamizh with over 30 years of clinical expertise and his former role as Dean of Sri Ramachandra Dental College & Hospital.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "AB 61, Anna Nagar",
         "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
         "postalCode": "600040",
         "addressCountry": "IN"
       },
-      "sameAs": ["https://www.instagram.com/dr.thamizhsdental/"],
-      "areaServed": "Anna Nagar, Chennai"
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0850",
+        "longitude": "80.2101"
+      },
+      "hasMap": "https://maps.google.com/?q=AB+61+Anna+Nagar+Chennai+600040",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+          "opens": "09:00",
+          "closes": "19:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/dr.thamizhsdental/"
+      ],
+      "areaServed": [
+        "Anna Nagar, Chennai",
+        "Kilpauk, Chennai",
+        "Nungambakkam, Chennai",
+        "Arumbakkam, Chennai"
+      ],
+      "priceRange": "\u20B9\u20B9\u20B9",
+      "medicalSpecialty": [
+        "General Dentistry",
+        "Cosmetic Dentistry",
+        "Dental Implants",
+        "Orthodontics",
+        "Paediatric Dentistry",
+        "Periodontics",
+        "Endodontics",
+        "Oral Surgery",
+        "Dental & Facial Aesthetics"
+      ]
     }
     </script>
   </head>
