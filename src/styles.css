@@ -2098,3 +2098,81 @@ section[id] {
     opacity: 0.7;
   }
 }
+/* Sticky Header */
+.site-header {
+  position: -webkit-sticky !important;
+  position: sticky !important;
+  top: 0;
+  z-index: 9999;
+  width: 100%;
+  background: #F5F0E6;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Fixed Header */
+.fixed-header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 99999;
+  background-color: #F5F0E6;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Anchor navigation spacing */
+html {
+  scroll-padding-top: 110px;
+}
+
+/* Hide mobile action buttons on desktop */
+.nav-mobile-actions {
+  display: none;
+}
+
+/* Mobile navigation actions */
+@media (max-width: 768px) {
+  .nav-mobile-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 20px 0 24px;
+  }
+
+  .nav-mobile-actions .mobile-action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    max-width: 260px;
+    min-height: 50px;
+    padding: 12px 24px;
+    box-sizing: border-box;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease;
+  }
+
+  .nav-mobile-actions .call-btn {
+    background: transparent;
+    color: #45472A;
+    border: 1px solid #45472A;
+  }
+
+  .nav-mobile-actions .book-btn {
+    background: #45472A;
+    color: #F5F0E6;
+    border: 2px solid #45472A;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.65);
+  }
+
+  .nav-mobile-actions .mobile-action-btn:active {
+    transform: scale(0.97);
+  }
+}

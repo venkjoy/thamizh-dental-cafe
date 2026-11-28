@@ -37,8 +37,7 @@ const WHATSAPP =
 
 const INSTA = "https://www.instagram.com/dr.thamizhsdental/";
 
-const MAPS =
-  "https://maps.google.com/?q=AB+61+Anna+Nagar+Chennai+600040";
+const MAPS = "https://maps.app.goo.gl/rxHLeazxKPHG1Eq58";
 
 /* TREATMENTS */
 const treatments = [
@@ -627,7 +626,7 @@ function App() {
                 <MapPin aria-hidden="true" />
                 <span>
                   <b>FIND US</b>
-                  AB 61, Anna Nagar
+                AB-61, 4th Street,Shanthi Colony, Anna Nagar
                   <br />
                   Chennai – 600 040, India
                   <br />
