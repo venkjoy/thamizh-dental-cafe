@@ -167,50 +167,58 @@ function App() {
 
       <main id="main-content">
 
-        {/* HERO */}
-        <section className="hero" id="home">
-          <div
-            className="hero-image"
-            role="img"
-            aria-label="Reception at Dr. Thamizh's Dental and Cosmetic Cafe"
-          >
-            <img
-              src="/images/clinic/reception.webp"
-              alt="Warm, welcoming reception at Dr. Thamizh's Dental and Cosmetic Cafe, Anna Nagar, Chennai"
-              fetchPriority="high"
-              decoding="sync"
-            />
-          </div>
+   
+{/* HERO */}
+<section className="hero" id="home">
+  <div
+    className="hero-image"
+    role="img"
+    aria-label="Dr. Thamizh's Dental and Cosmetic Cafe"
+  >
+    <picture>
+      {/* Mobile image */}
+      <source
+        media="(max-width: 768px)"
+        srcSet="/images/clinic/mobile_view.png"
+      />
 
-          <div className="hero-shade" aria-hidden="true" />
+      {/* Desktop image */}
+      <img
+        src="/images/clinic/reception.webp"
+        alt="Dr. Thamizh at his dental clinic"
+        fetchPriority="high"
+        decoding="sync"
+      />
+    </picture>
+  </div>
 
-          <div className="hero-content">
-            <p className="eyebrow hero-eyebrow">
-              <span aria-hidden="true" />
-              A DIFFERENT KIND OF DENTAL EXPERIENCE
-            </p>
+  <div className="hero-shade" aria-hidden="true" />
 
-            <h1>
-              Your favourite spot
-              <br />
-              <em>for a smile makeover.</em>
-            </h1>
+  <div className="hero-content">
+    <p className="eyebrow hero-eyebrow">
+      <span aria-hidden="true" />
+      A DIFFERENT KIND OF DENTAL EXPERIENCE
+    </p>
 
-            
+    <h1>
+      Your favourite spot
+      <br />
+      <em>for a smile makeover.</em>
+    </h1>
+  </div>
 
-          </div>
+  <div className="hero-bottom" aria-hidden="true">
+    <span>ANNA NAGAR · CHENNAI</span>
+    <span>SMILE · HEALTH · BEAUTY</span>
+  </div>
 
-          <div className="hero-bottom" aria-hidden="true">
-            <span>ANNA NAGAR · CHENNAI</span>
-            <span>SMILE · HEALTH · BEAUTY</span>
-          </div>
+  <div className="hero-seal" aria-hidden="true">
+    <span>CARE WITH</span>
+    <b>♡</b>
+    <span>CONFIDENCE</span>
+  </div>
+</section>
 
-          <div className="hero-seal" aria-hidden="true">
-            <span>CARE WITH</span>
-            <b>♡</b>
-            <span>CONFIDENCE</span>
-          </div>
-        </section>
 
         {/* ABOUT */}
         <section className="intro-section section-pad" id="about">
