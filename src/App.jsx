@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Loader from "./components/Loader";
 import {
   ArrowUpRight,
   ArrowRight,
@@ -162,6 +163,7 @@ function App() {
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
+         <Loader />
 
       <Header />
 
